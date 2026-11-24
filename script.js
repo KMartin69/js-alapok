@@ -1,3 +1,4 @@
+"use strict";
 // console.log("Sikeres összekötés ✅");
 
 // // alapvető operátorok
@@ -142,11 +143,59 @@
 //     console.log("Nem érvényes nap!");
 // }
 
-const age = 23;
-age >= 18
-  ? console.log("David can start drinking and driving 🚗")
-  : console.log("David is too young. Wait a few years ⏳");
+// const age = 23;
+// age >= 18
+//   ? console.log("David can start drinking and driving 🚗")
+//   : console.log("David is too young. Wait a few years ⏳");
 
-  const drink = age >= 18 ? "wine 🍷" : "water 💧";
+//   const drink = age >= 18 ? "wine 🍷" : "water 💧";
 
-  console.log(drink);
+//   console.log(drink);
+// }
+// const SzuletesiEv = 2002;
+// if (SzuletesiEv > 2000){
+//   let szazad=20;
+// } else{
+//   let szazad = 21;
+//   console.log("${szazadban} században született")
+// }
+
+// let HasDriversLicense = false;
+// const passtest = true;
+
+// if (passtest){
+//     HasDriversLicense = true
+// }
+// if (HasDriversLicense){
+//   console.log("Vezethetek")
+// }
+
+// const interface = "Hangkártya";
+// const private = 23;
+
+// function logger() {
+//   console.log("A nevem Talabér")
+// }
+
+// logger()
+// logger()
+// logger()
+
+// function fruitProcessor(apples, oranges) {
+  // console.log(apples, oranges);
+//   const juice = "gyümölcslé ${apples} db almábol ${oranges} db narancsbol";
+//   return juice;
+// }
+
+// const applejuice = fruitProcessor(5, 0);
+// console.log(applejuice);
+
+// const appleorangejuice = fruitProcessor(2,4)
+// console.log(appleorangejuice)
+
+function agecalc(birthyear){
+  return 2026 - birthyear
+}
+
+const age1 = calcAge1(1999)
+console.log(age1)
