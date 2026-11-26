@@ -218,11 +218,41 @@
 // }
 // console.log(yearsUntilRetirement(1999))
 
+// console.log(NameAndYearsUntilRetirement(2009, "Talabér"));
 
-// const NameAndYearsUntilRetirement = (birthyear, firstname) => {
-//     const age = 2026 - birthyear;
-//     const retirement = 65 - age;
-//     return `${firstname}-nek ${retirement} év van hátra a nyugdíjig`;
+// function MultiplyByFour(fruit) {
+//   return fruit * 4;
 // }
 
+// function fruitProcessor(apples, oranges) {
+//   const applePieces = MultiplyByFour(apples);
+//   const orangePieces = MultiplyByFour(oranges);
+//   const juice = `Gyümölcslé ${applePieces} almadarabból ${orangePieces} naracsdarabból.`;
+//   return juice;
+// }
+// console.log(fruitProcessor(2, 3));
+
+// const calcAge = function (birthyear) {
+//   return 2026 - birthyear;
+// };
+
+// const NameAndYearsUntilRetirement = (birthyear, firstname) => {
+//   const age = calcAge(birthyear);
+//   const retirement = 65 - age;
+
+//   if (retirement < 0) {
+//     console.log(`${firstname} ${retirement} év mulva mehet nyugdijba`);
+//     return retirement;
+//   } else {
+//     console.log(' ${firstname} már elérte a nyugdíjkorhatárt');
+//     return -1;
+//   }
+// };
 // console.log(NameAndYearsUntilRetirement(2009, "Talabér"));
+// console.log(NameAndYearsUntilRetirement(1950, "David"));
+// console.log(NameAndYearsUntilRetirement(1990, "Balázs"));
+
+const friends = ["Tóbiás", "Tekla", "Talabér","Frédi","Balázs","Teofil", "Ungi Tamás TanárÚr"];
+console.log(friends);
+
+console.log(friends[0]);
