@@ -1,65 +1,104 @@
 "use strict";
+
 // console.log("Sikeres összekötés ✅");
 
-// // alapvető operátorok
+// // Alapvető operátorok
+
 // const now = 2026;
-// const eletkorDavid = now - 2009
-// const eletkorTalaber =now - 2009
+// const eletkorDavid = now - 2009;
+// const eletkorTalaber = now - 2009;
 
-// console.log(eletkorDavid)
-// console.log(eletkorTalaber)
-// console.log(eletkorDavid * 2, eletkorTalaber / 10, 2**3)
+// console.log(eletkorDavid);
+// console.log(eletkorTalaber);
+// console.log(eletkorDavid * 2, eletkorTalaber / 10, 2 ** 3)
 
-// const vezeteknev = "Bellai"
-// const keresztnev = "Talabér"
-// console.log(vezeteknev + keresztnev)
-// console.log(vezeteknev + " " + keresztnev)
+// const vezetekNev = "Bellai";
+// const keresztNev = "Talabér";
+// console.log(vezetekNev + keresztNev);
+// console.log(vezetekNev + " " + keresztNev);
 
+// // Értékadás lépései
 // let x = 10 + 5;
 
-// // x = x + 10
+// // x = x + 10;
 
 // x += 10;
-// x*=4
+// x *= 4;
 
 // x++;
 // x--;
 // console.log(x)
 
+// // Összehasonlító operátorok 
+
 // console.log(eletkorDavid >= eletkorTalaber)
 
-// const keresztnev = "Balázs";
-// const foglalkozásSzeretne = "Kezdő programozó";
-
-// const foglalkozasjelenleg = "Kezdő kábeldugdosó";
-// const SzuletesiEv = 2009;
+// const keresztNev = "Balázs";
+// const foglalkozasSzeretne = "kezdő programozó";
+// const foglalkozasMarad = "kezdő kábeldugdosó";
+// const szuletesiEv = 2009;
 // const ev = 2026;
 
-// const balazs =
-//   keresztnev +
-//   " Vagyok, " +
-//   (ev - SzuletesiEv) +
-//   " éves " +
-//   foglalkozásSzeretne +
-//   " szeretnek lenni!";
+// const balazs = keresztNev + " vagyok, " + (ev - szuletesiEv) + " éves " + foglalkozasSzeretne + " szeretnék lenni!";
 // console.log(balazs)
 
-// const bekertev = "1991";
-// console.log(bekertev + 18);
+// const balazsUj = `${keresztNev} vagyok, ${ev - szuletesiEv} éves ${foglalkozasSzeretne} szeretnék lenni!`;
+// console.log(balazsUj);
 
-// const SzuletesiEv = Number(bekertev);
-// console.log(SzuletesiEv + 18);
+// console.log("Talabér vagyok \n\ haladó programozó");
+
+// console.log(`Talabér vagyok
+//     haladó programozó`);
+
+// const kor = 16;
+// const elegIdos = kor >= 18;
+
+// if (elegIdos) {
+//     console.log(`Teofil ihat bort 🍷`);
+// } else {
+//     const evekHatra = 18 - kor;
+//     console.log(`Teofil még nem ihat bort várnia kell ${evekHatra} évet. ❌`);
+// }
+
+
+// const szuletesiEv = 2002;
+// let szazad;
+
+// if (szuletesiEv <= 2000) {
+//     szazad = 20;
+//     console.log(`${szazad} században születtél.`)
+// } else {
+//     szazad =21;
+//     console.log(`${szazad} században születtél.`)
+// }
+
+// console.log(szazad)
+
+// const bekertEv = "1991";
+// console.log(bekertEv + 18);
+
+// const szuletesiEv = Number(bekertEv);
+// console.log(szuletesiEv + 18);
 
 // console.log(Number("Talabér"));
-// console.log(typeof SzuletesiEv);
+// console.log(typeof szuletesiEv);
 
-// console.log("Én " + 23 + " éves vagyok");
+
+// console.log("Én " + 23 + " éves vagyok.");
 
 // console.log("23" - "10" - 3);
-// console.log("Talabér"-"Olivér")
+
+// console.log("Talabér" - "Olivér");
 
 // console.log("23" * "2");
 // console.log("24" / "2");
+
+// let n = "1" + 1;
+// n = n - 1;
+// console.log(n);
+
+// console.log(2 + 3 + 4 - "5");
+// console.log("10" - "4" - "3" - 2 + "5");
 
 // console.log(Boolean(1));
 // console.log(Boolean(undefined));
@@ -69,35 +108,39 @@
 
 // const kor = 18;
 
-// if (kor === 18) console.log("Most lettél nagykorú!");
-// console.log(18===18)
-// console.log(18==18)
-// console.log(18==="18")
-// console.log(18=="18")
+// if (kor === 18) console.log(`Most lettél nagykorú`);
+
+// console.log(18 === 18);
+// console.log(18 == 18);
+// console.log(18 === "18");
+// console.log(18 == "18");
 
 // const kedvenc = Number(prompt("Mi a kedvenc számod?"));
+
 // console.log(kedvenc, typeof kedvenc);
 // if (kedvenc === 23) {
 //     console.log("A 23 egy nagyszerű szám!");
-// } else if (kedvenc === 7){
-//     console.log("A 7 is egy nagyszerű szám!");
-// } else if (kedvenc === 27){
-//     console.log("A 27 a legjobb szám!");
-// } else{
-//     console.log("Más számot választottál!");
+// } else if (kedvenc === 7) {
+//     console.log("A 7 is egy jó szám.");
+// } else if (kedvenc === 27) {
+//     console.log("A 27 a legjobb szám.");
+// } else {
+//     console.log("Más számot választottál");
 // }
-// if (kedvenc !== 27){
-//     console.log("Miért nem a 27-et választottad?");
+
+
+// if (kedvenc !== 27) {
+//     console.log("Nem értem miért nem 27-et választottál");
 // }
 
 // const age = 16;
 // const a = age >= 20;
-// const b = age < 20;
+// const b = age < 30;
 
 // console.log(a);
 // console.log(b);
 
-// logikai operatorok
+// // Logikai operátorok
 
 // console.log(!a);
 // console.log(a && b);
@@ -105,154 +148,184 @@
 // console.log(!a && b);
 // console.log(a && !b);
 
-// const HasDriversLicense = true;
-// const HasGoodVision = true;
-// const IsTired = false;
+// const hasDriverLincense = true;
+// const hasGoodVision = true;
+// const isTired = false;
 
-// const shouldDrive = HasDriversLicense && HasGoodVision && !IsTired;
+
+// const shouldDrive = hasDriverLincense && hasGoodVision && !isTired;
 
 // if (shouldDrive) {
-//     console.log("David is able to drive!");
-// } else{
-//     console.log("Someone else should drive...");
+//     console.log("Te vezethetsz.");
+// } else {
+//     console.log("Nem neked kellene vezetni.");
 // }
 
-// const day = "Hétfő";
 
-// switch (day) {
-//   case "Hétfő":
-//     console.log("Ma van a hét első napja! Dupla TJ");
-//     break;
-//   case "Kedd":
-//     console.log("Ma van a hét második napja! Dupla adatbázis");
-//     break;
-//   case "Szerda":
-//     console.log("Ma van a hét harmadik napja! Fizika első");
-//     break;
-//   case "Csütörtök":
-//     console.log("Ma van a hét negyedik napja! Dupla magyar");
-//     break;
-//   case "Péntek":
-//     console.log("Kis szombat");
-//     break;
-//   case "Szombat":
-//   case "Vasárnap":
-//     console.log("Hétvége");
-//     break;
-//   default:
-//     console.log("Nem érvényes nap!");
+// let hasDriversLincense = false;
+// const passTest = true;
+
+// if (passTest) {
+//     hasDriversLincense = true;
 // }
 
-// const age = 23;
-// age >= 18
-//   ? console.log("David can start drinking and driving 🚗")
-//   : console.log("David is too young. Wait a few years ⏳");
-
-//   const drink = age >= 18 ? "wine 🍷" : "water 💧";
-
-//   console.log(drink);
-// }
-// const SzuletesiEv = 2002;
-// if (SzuletesiEv > 2000){
-//   let szazad=20;
-// } else{
-//   let szazad = 21;
-//   console.log("${szazadban} században született")
+// if (hasDriversLincense) {
+//     console.log("Vezethetek");
 // }
 
-// let HasDriversLicense = false;
-// const passtest = true;
-
-// if (passtest){
-//     HasDriversLicense = true
-// }
-// if (HasDriversLicense){
-//   console.log("Vezethetek")
-// }
-
-// const interface = "Hangkártya";
+// const interface = "hangkártya";
 // const private = 23;
 
 // function logger() {
-//   console.log("A nevem Talabér")
+//     console.log("A nevem Talabér");
 // }
 
-// logger()
-// logger()
-// logger()
+// logger();
+// logger();
+// logger();
 
 // function fruitProcessor(apples, oranges) {
-// console.log(apples, oranges);
-//   const juice = "gyümölcslé ${apples} db almábol ${oranges} db narancsbol";
-//   return juice;
+//     // console.log(apples, oranges);
+//     const juice = `Gyümölcslé ${apples} db almából ${oranges} db narancsból.`;
+//     return juice;
 // }
 
-// const applejuice = fruitProcessor(5, 0);
-// console.log(applejuice);
+// const appleJuice = fruitProcessor(5, 0);
+// console.log(appleJuice);
 
-// const appleorangejuice = fruitProcessor(2,4)
-// console.log(appleorangejuice)
-// console.log(calcAge3)
-// Függvénydeklaráció
-// function calcAge1(birthyear) {
-//   return 2026 - birthyear;
+// const appleOrangeJuice = fruitProcessor(2, 4);
+// console.log(appleOrangeJuice);
+
+
+// console.log(calcAge3(2009));
+
+// // Függvénydekraláció
+
+// function calcAge1(birthYear) {
+//    return 2026 - birthYear;
 // }
 
 // const age1 = calcAge1(1999);
 // console.log(age1);
 
-// const calcAge2 = function (birthyear) {
-//   return 2026 - birthyear;
-// };
+
+// // Függvénykifejezés
+// const calcAge2 = function (birthYear) {
+//     return 2026 - birthYear;
+// }
+
 // const age2 = calcAge2(1999);
 // console.log(age2);
 
-// const calcAge3 = (birthyear) => 2026 - birthyear;
+// // Nyílfüggvények
+
+// const calcAge3 = birthYear => 2026 - birthYear;
+
 // const age3 = calcAge3(1999);
 // console.log(age3);
 
-// const yearsUntilRetirement = (birthyear) => {
-//   const age = 2026 - birthyear;
-//   const retirement = 65 - age;
-//   return retirement;
+// const yearsUntilRetirement = birthYear => {
+//     const age = 2026 - birthYear;
+//     const retirement = 65 - age;
+//     return retirement;
 // }
-// console.log(yearsUntilRetirement(1999))
 
-// console.log(NameAndYearsUntilRetirement(2009, "Talabér"));
+// console.log(yearsUntilRetirement(2009));
 
-// function MultiplyByFour(fruit) {
-//   return fruit * 4;
+
+// const yearsUntilRetirement = (birthYear, firstName) => {
+//     const age = 2026 - birthYear;
+//     const retirement = 65 - age;
+//     return `${firstName} ${retirement} év múlva mehet nyugdíjba.`;
 // }
+
+// console.log(yearsUntilRetirement(2009, "Balázs"));
+// console.log(yearsUntilRetirement(2009, "Bálint"));
+// console.log(yearsUntilRetirement(1987, "Tanár úr"));
+
+// function multiplyByFour(fruit) {
+//     return fruit * 4; 
+// }
+
+
 
 // function fruitProcessor(apples, oranges) {
-//   const applePieces = MultiplyByFour(apples);
-//   const orangePieces = MultiplyByFour(oranges);
-//   const juice = `Gyümölcslé ${applePieces} almadarabból ${orangePieces} naracsdarabból.`;
-//   return juice;
+//     const applePieces = multiplyByFour(apples);
+//     const orangePieces = multiplyByFour(oranges);
+//     const juice = `Gyümölcslé ${applePieces} almadarabból és ${orangePieces} narancsdarabból áll.`;
+//     return juice;
 // }
-// console.log(fruitProcessor(2, 3));
 
-// const calcAge = function (birthyear) {
-//   return 2026 - birthyear;
-// };
+// console.log(fruitProcessor(2,3));
 
-// const NameAndYearsUntilRetirement = (birthyear, firstname) => {
-//   const age = calcAge(birthyear);
-//   const retirement = 65 - age;
 
-//   if (retirement < 0) {
-//     console.log(`${firstname} ${retirement} év mulva mehet nyugdijba`);
-//     return retirement;
-//   } else {
-//     console.log(' ${firstname} már elérte a nyugdíjkorhatárt');
-//     return -1;
-//   }
-// };
-// console.log(NameAndYearsUntilRetirement(2009, "Talabér"));
-// console.log(NameAndYearsUntilRetirement(1950, "David"));
-// console.log(NameAndYearsUntilRetirement(1990, "Balázs"));
+// const calcAge = function(birthYear) {
+//     return 2026 - birthYear;
+// }
 
-const friends = ["Tóbiás", "Tekla", "Talabér","Frédi","Balázs","Teofil", "Ungi Tamás TanárÚr"];
+
+// const yearsUntilRetirement = (birthYear, firstName) => {
+//     const age = calcAge(birthYear);
+//     const retirement = 65 - age;
+
+//     if (retirement > 0) {
+//         console.log(`${firstName} ${retirement} év múlva mehet nyugdíjba.`);
+//         return retirement;
+//     } else {
+//         console.log(`${firstName} már elérte a nyugdíj korhatárt`);
+//         return -1;
+//     }
+// }
+
+
+
+// console.log(yearsUntilRetirement(2009, "Balázs"));
+// console.log(yearsUntilRetirement(2009, "Bálint"));
+// console.log(yearsUntilRetirement(1987, "Tanár úr"));
+// console.log(yearsUntilRetirement(1948, "Talabér"));
+
+// const friends = ["Talabér", "Tekla", "Tóbiás", "Frédi", "Balázs", "Teofil"];
+// console.log(friends);
+
+// console.log(friends[2]);
+// console.log(friends.length);
+// console.log(friends[friends.length - 1]);
+
+// friends[2] = "Olivér";
+// console.log(friends);
+
+// const firstName = "János";
+// const janos = [firstName, "Kovács", 1991, "kábeldugdosó", friends];
+
+// console.log(janos[janos.length - 1].length);
+
+// const calcAge = function (birthYear) {
+//     return 2026 - birthYear;
+// }
+
+
+// const years = [1987, 1967, 2009, 2020, 2011, 2027]
+
+// console.log(calcAge(years));
+
+// console.log(calcAge(years[1]))
+// console.log(calcAge(years[years.length - 1]))
+
+const friends = ["Talabér", "Tekla", "Tóbiás"];
 console.log(friends);
 
-console.log(friends[0]);
+const newLength = friends.push("Martin");
+console.log(friends);
+console.log(newLength);
+
+const newLength2 = friends.unshift("Zsombor");
+console.log(friends);
+console.log(newLength2);
+
+const popped = friends.pop();
+console.log(popped);
+console.log(friends);
+
+const shifted = friends.shift();
+console.log(shifted);
+console.log(friends);
