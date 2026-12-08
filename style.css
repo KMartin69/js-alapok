@@ -2,7 +2,7 @@ body {
   height: 100vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(to top left, #0a147f, #a206a2);
+  background: linear-gradient(to top left, #2834b4, #950795);
 }
 h1 {
   font-family: sans-serif;
