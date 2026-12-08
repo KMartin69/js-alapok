@@ -29,7 +29,11 @@
 // x--;
 // console.log(x)
 
+<<<<<<< HEAD
 // // Összehasonlító operátorok
+=======
+// // Összehasonlító operátorok 
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 
 // console.log(eletkorDavid >= eletkorTalaber)
 
@@ -60,6 +64,10 @@
 //     console.log(`Teofil még nem ihat bort várnia kell ${evekHatra} évet. ❌`);
 // }
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // const szuletesiEv = 2002;
 // let szazad;
 
@@ -82,6 +90,10 @@
 // console.log(Number("Talabér"));
 // console.log(typeof szuletesiEv);
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // console.log("Én " + 23 + " éves vagyok.");
 
 // console.log("23" - "10" - 3);
@@ -126,6 +138,10 @@
 //     console.log("Más számot választottál");
 // }
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // if (kedvenc !== 27) {
 //     console.log("Nem értem miért nem 27-et választottál");
 // }
@@ -149,6 +165,10 @@
 // const hasGoodVision = true;
 // const isTired = false;
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // const shouldDrive = hasDriverLincense && hasGoodVision && !isTired;
 
 // if (shouldDrive) {
@@ -157,9 +177,16 @@
 //     console.log("Nem neked kellene vezetni.");
 // }
 
+<<<<<<< HEAD
 // let hasDriversLincense = false;
 // const passTest = true;
 
+=======
+
+// let hasDriversLincense = false;
+// const passTest = true;
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // if (passTest) {
 //     hasDriversLincense = true;
 // }
@@ -191,6 +218,10 @@
 // const appleOrangeJuice = fruitProcessor(2, 4);
 // console.log(appleOrangeJuice);
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // console.log(calcAge3(2009));
 
 // // Függvénydekraláció
@@ -202,6 +233,10 @@
 // const age1 = calcAge1(1999);
 // console.log(age1);
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // // Függvénykifejezés
 // const calcAge2 = function (birthYear) {
 //     return 2026 - birthYear;
@@ -225,10 +260,15 @@
 
 // console.log(yearsUntilRetirement(2009));
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // const yearsUntilRetirement = (birthYear, firstName) => {
 //     const age = 2026 - birthYear;
 //     const retirement = 65 - age;
 //     return `${firstName} ${retirement} év múlva mehet nyugdíjba.`;
+<<<<<<< HEAD
 // }
 
 // console.log(yearsUntilRetirement(2009, "Balázs"));
@@ -237,7 +277,19 @@
 
 // function multiplyByFour(fruit) {
 //     return fruit * 4;
+=======
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
 // }
+
+// console.log(yearsUntilRetirement(2009, "Balázs"));
+// console.log(yearsUntilRetirement(2009, "Bálint"));
+// console.log(yearsUntilRetirement(1987, "Tanár úr"));
+
+// function multiplyByFour(fruit) {
+//     return fruit * 4; 
+// }
+
+
 
 // function fruitProcessor(apples, oranges) {
 //     const applePieces = multiplyByFour(apples);
@@ -247,6 +299,7 @@
 // }
 
 // console.log(fruitProcessor(2,3));
+<<<<<<< HEAD
 
 // const calcAge = function(birthYear) {
 //     return 2026 - birthYear;
@@ -329,3 +382,77 @@
 // console.log(janos["calcage"](1991));
 
 // console.log(janos.age);
+=======
+
+
+// const calcAge = function(birthYear) {
+//     return 2026 - birthYear;
+// }
+
+
+// const yearsUntilRetirement = (birthYear, firstName) => {
+//     const age = calcAge(birthYear);
+//     const retirement = 65 - age;
+
+//     if (retirement > 0) {
+//         console.log(`${firstName} ${retirement} év múlva mehet nyugdíjba.`);
+//         return retirement;
+//     } else {
+//         console.log(`${firstName} már elérte a nyugdíj korhatárt`);
+//         return -1;
+//     }
+// }
+
+
+
+// console.log(yearsUntilRetirement(2009, "Balázs"));
+// console.log(yearsUntilRetirement(2009, "Bálint"));
+// console.log(yearsUntilRetirement(1987, "Tanár úr"));
+// console.log(yearsUntilRetirement(1948, "Talabér"));
+
+// const friends = ["Talabér", "Tekla", "Tóbiás", "Frédi", "Balázs", "Teofil"];
+// console.log(friends);
+
+// console.log(friends[2]);
+// console.log(friends.length);
+// console.log(friends[friends.length - 1]);
+
+// friends[2] = "Olivér";
+// console.log(friends);
+
+// const firstName = "János";
+// const janos = [firstName, "Kovács", 1991, "kábeldugdosó", friends];
+
+// console.log(janos[janos.length - 1].length);
+
+// const calcAge = function (birthYear) {
+//     return 2026 - birthYear;
+// }
+
+
+// const years = [1987, 1967, 2009, 2020, 2011, 2027]
+
+// console.log(calcAge(years));
+
+// console.log(calcAge(years[1]))
+// console.log(calcAge(years[years.length - 1]))
+
+const friends = ["Talabér", "Tekla", "Tóbiás"];
+console.log(friends);
+
+const newLength = friends.push("Martin");
+console.log(friends);
+console.log(newLength);
+
+const newLength2 = friends.unshift("Zsombor");
+console.log(friends);
+console.log(newLength2);
+
+const popped = friends.pop();
+console.log(popped);
+console.log(friends);
+
+const shifted = friends.shift();
+console.log(shifted);
+console.log(friends);
+>>>>>>> 174680aa6b41e68fcbbf9d466d613503f2f5a917
