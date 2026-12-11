@@ -29,7 +29,7 @@
 // x--;
 // console.log(x)
 
-// // Összehasonlító operátorok
+// // Összehasonlító operátorok 
 
 // console.log(eletkorDavid >= eletkorTalaber)
 
@@ -60,6 +60,7 @@
 //     console.log(`Teofil még nem ihat bort várnia kell ${evekHatra} évet. ❌`);
 // }
 
+
 // const szuletesiEv = 2002;
 // let szazad;
 
@@ -81,6 +82,7 @@
 
 // console.log(Number("Talabér"));
 // console.log(typeof szuletesiEv);
+
 
 // console.log("Én " + 23 + " éves vagyok.");
 
@@ -126,6 +128,7 @@
 //     console.log("Más számot választottál");
 // }
 
+
 // if (kedvenc !== 27) {
 //     console.log("Nem értem miért nem 27-et választottál");
 // }
@@ -149,6 +152,7 @@
 // const hasGoodVision = true;
 // const isTired = false;
 
+
 // const shouldDrive = hasDriverLincense && hasGoodVision && !isTired;
 
 // if (shouldDrive) {
@@ -156,6 +160,7 @@
 // } else {
 //     console.log("Nem neked kellene vezetni.");
 // }
+
 
 // let hasDriversLincense = false;
 // const passTest = true;
@@ -191,6 +196,7 @@
 // const appleOrangeJuice = fruitProcessor(2, 4);
 // console.log(appleOrangeJuice);
 
+
 // console.log(calcAge3(2009));
 
 // // Függvénydekraláció
@@ -201,6 +207,7 @@
 
 // const age1 = calcAge1(1999);
 // console.log(age1);
+
 
 // // Függvénykifejezés
 // const calcAge2 = function (birthYear) {
@@ -225,6 +232,7 @@
 
 // console.log(yearsUntilRetirement(2009));
 
+
 // const yearsUntilRetirement = (birthYear, firstName) => {
 //     const age = 2026 - birthYear;
 //     const retirement = 65 - age;
@@ -236,8 +244,10 @@
 // console.log(yearsUntilRetirement(1987, "Tanár úr"));
 
 // function multiplyByFour(fruit) {
-//     return fruit * 4;
+//     return fruit * 4; 
 // }
+
+
 
 // function fruitProcessor(apples, oranges) {
 //     const applePieces = multiplyByFour(apples);
@@ -248,9 +258,11 @@
 
 // console.log(fruitProcessor(2,3));
 
+
 // const calcAge = function(birthYear) {
 //     return 2026 - birthYear;
 // }
+
 
 // const yearsUntilRetirement = (birthYear, firstName) => {
 //     const age = calcAge(birthYear);
@@ -264,6 +276,8 @@
 //         return -1;
 //     }
 // }
+
+
 
 // console.log(yearsUntilRetirement(2009, "Balázs"));
 // console.log(yearsUntilRetirement(2009, "Bálint"));
@@ -281,65 +295,127 @@
 // console.log(friends);
 
 // const firstName = "János";
-// const janos = [firstName, "Kovács", 1991, "Kábeldugdosó", friends];
-// console.log(janos[janos.length -1].length);
+// const janos = [firstName, "Kovács", 1991, "kábeldugdosó", friends];
 
-// const calcAge = function(birthYear) {
+// console.log(janos[janos.length - 1].length);
+
+// const calcAge = function (birthYear) {
 //     return 2026 - birthYear;
 // }
 
-// const years =[1987, 1967, 2009, 2017, 2011, 2027];
+
+// const years = [1987, 1967, 2009, 2020, 2011, 2027]
+
 // console.log(calcAge(years));
-// console.log(calcAge(years[1]));
+
+// console.log(calcAge(years[1]))
+// console.log(calcAge(years[years.length - 1]))
 
 // const friends = ["Talabér", "Tekla", "Tóbiás"];
 // console.log(friends);
-// const newlength = friends.push("Martin")
-// console.log(friends);
-// console.log(newlength);
 
-// const newlength2=friends.unshift("Zsombor")
+// const newLength = friends.push("Martin");
 // console.log(friends);
-// console.log(newlength2);
+// console.log(newLength);
 
-// const popped=friends.pop();
+// const newLength2 = friends.unshift("Zsombor");
+// console.log(friends);
+// console.log(newLength2);
+
+// const popped = friends.pop();
 // console.log(popped);
 // console.log(friends);
 
-// const shifted=friends.shift();
+// const shifted = friends.shift();
 // console.log(shifted);
 // console.log(friends);
 
+
 // const janos = {
-//   firstname: "János",
-//   lastname: "Kovács",
-//   birthyear: 1991,
-//   job: "Kábeldugdosó",
-//   friends: ["Balázs", "Talabér", "SAEH", "Ungi Tamás"],
-//   hasDriversLincense: true,
-
-//   calcage: function (birthYear) {
-//     // console.log(this);
-//     this.age = 2037 - this.birthYear;
-//     return this.age;
-//   },
-// };
-
-// console.log(janos.age);
-// console.log(janos["calcage"](1991));
-
-// console.log(janos.age);
+//     firstName: 'János',
+//     lastName: 'Kovács',
+//     birthYear: 1991,
+//     job: 'kábeldugdosó',
+//     friends: ['Balázs', 'Talabér', 'SAEH',' Ungi Tamás'],
+//     hasDriversLicense: true,
+  
+//     calcAge: function () {
+//       this.age = 2037 - this.birthYear
+//       return this.age;
+//     }
+//   };
 
 
-for (let rep =1; rep <= 10; rep++) {
-    console.log(`Ismétlés száma: ${rep}`);
-}
+// console.log(janos.age)  
 
-const janos = {
-    firstName: 'János',
-    lastName: 'Kovács',
-    birthYear: 1991,
-    job: 'tanár',
-    friends: ['Michael', 'Peter', 'Steven'],
+// console.log(janos.calcAge());
 
+// console.log(janos.age)  
+
+// for (let rep = 4; rep <= 10; rep++) {
+//     console.log(`Edzésgyakorlat - ${rep}. ismétlés 🏋️‍♀️`)
+// }
+
+// const janosArray = [
+//     'János',
+//     'Kovács',
+//     2026 - 1991,
+//     'kábeldugdosó',
+//     ['Michael', 'Peter', 'Steven']
+//   ];
+
+// for (let i = 0; i < janosArray.length; i++) {
+//     console.log(janosArray[i]);
+// }
+
+// const types = [];
+
+
+// for (let i = 0; i < janosArray.length; i++) {
+//   console.log(janosArray[i], typeof janosArray[i]);
+//   types[i] = typeof janosArray[i];
+// }
+
+// console.log(types);
+
+// console.log("--- Csak szöveg ---");
+
+// for (let i = 0; i < janosArray.length; i++) {
+//   if (typeof janosArray[i] !== "string") continue;
+  
+// console.log(janosArray[i], typeof janosArray[i]);
+
+// }
+// console.log("--- Megállás az első számnál ---");
+
+// for (let i = 0; i < janosArray.length; i++) {
+//   if (typeof janosArray[i] !== "string") break;
+
+// console.log(janosArray[i], typeof janosArray[i]);
+
+// }
+// console.log("--- Visszafele ---");
+
+// for (let i = janosArray.length-1; i >= 0; i--) {
+
+// console.log(janosArray[i]);
+// console.log([i])
+
+// }
+
+
+// console.log("Balázs lemegy edzeni 🏋️‍♀️ van 6 edzése és 4 ismétlése");
+// const edzesek = 6;
+
+// for (let edzes = 1; edzes <= 4; edzes++){
+//     console.log(`Balázs gyakorlatának ${edzes} sorozata 🏋️‍♀️`);
+//     for(let ismetles = 1; ismetles <=6; ismetles++){
+//         console.log(`Balázs ${edzes}. sorozatának ${ismetles}. ismétlése 🏋️‍♀️`);
+//     }
+// }
+
+let rep = 1;
+while(rep <= 100) {
+    console.log(`Edzésgyakorlat - ${rep}. ismétlés 🏋️‍♀️`);
+    rep++;
 }
